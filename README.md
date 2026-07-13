@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ayush Sah 👋
 
-<!--
-**AyushSah112/AyushSah112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student learning Python, moving from theory to hands-on projects
+🛠️ Currently building small Python mini-projects
+📚 Learning path: started with CodeWithHarry, now practicing by building
 
-Here are some ideas to get you started:
+## Projects I'm proud of
+- [Python-Mini-Projects](https://github.com/AyushSah112/Python-Mini-Projects) — a growing collection of Python practice projects
+- [Cowboy-Bull-Game](https://github.com/AyushSah112/Cowboy-Bull-Game) — terminal Cows and Bulls game with difficulty levels
+- [QR-code-generator](https://github.com/AyushSah112/QR-code-generator) — converts text/URLs into QR codes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect with me
+📧 ayushsah069@gmail.com
+💼 [LinkedIn](https://linkedin.com/in/ayushsah112)
