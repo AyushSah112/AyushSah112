@@ -7,7 +7,7 @@
 📚 Learning path: started with CodeWithHarry, now practicing by building
 
 ## Connect with me
-📧 [Gmail](ayushsah069@gmail.com)
+📧 ayushsah069@gmail.com
 
 💼 [LinkedIn](https://linkedin.com/in/ayushsah112)
 
