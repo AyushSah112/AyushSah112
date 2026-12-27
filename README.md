@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+I’m currently learning C++ 
+How to reach me: Through links i provided in my profile
 <!--
 **AyushSah112/AyushSah112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
